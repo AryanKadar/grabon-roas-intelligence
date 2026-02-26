@@ -1,0 +1,58 @@
+# ========================
+# GrabOn ROAS Intelligence
+# .gitignore
+# ========================
+
+# ---- Python / Backend ----
+Backend/venv/
+Backend/__pycache__/
+Backend/app/__pycache__/
+Backend/app/routers/__pycache__/
+Backend/app/services/__pycache__/
+Backend/app/models/__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+*.log
+
+# ---- Environment Variables (NEVER commit these) ----
+Backend/.env
+Frontend/.env
+.env
+.env.*
+!.env.example
+
+# ---- Node.js / Frontend ----
+Frontend/node_modules/
+node_modules/
+Frontend/dist/
+Frontend/build/
+Frontend/.vite/
+*.local
+
+# ---- OS & Editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- Windows ----
+desktop.ini
+$RECYCLE.BIN/
